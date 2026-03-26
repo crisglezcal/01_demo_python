@@ -1,7 +1,7 @@
 # Python desde cero - Demo de aprendizaje
 
 ![Python](https://img.shields.io/badge/Python-Aprendiendo-3776AB?logo=python&logoColor=white)
-![Estado](https://img.shields.io/badge/Estado-En%20progreso-success)
+![Estado](https://img.shields.io/badge/Estado-Terminado-success)
 ![Objetivo](https://img.shields.io/badge/Objetivo-Fundamentos%20de%20Python-informational)
 
 Repositorio de práctica para aprender **fundamentos de Python** con ejemplos sencillos y progresivos.
